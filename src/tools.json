@@ -1,0 +1,782 @@
+[
+  {
+    "name": "advanced-payload-generation",
+    "category": "ai",
+    "endpoint": "/api/ai/advanced-payload-generation"
+  },
+  {
+    "name": "generate_payload",
+    "category": "ai",
+    "endpoint": "/api/ai/generate_payload"
+  },
+  {
+    "name": "test_payload",
+    "category": "ai",
+    "endpoint": "/api/ai/test_payload"
+  },
+  {
+    "name": "business-logic-workflow",
+    "category": "bugbounty",
+    "endpoint": "/api/bugbounty/business-logic-workflow"
+  },
+  {
+    "name": "comprehensive-assessment",
+    "category": "bugbounty",
+    "endpoint": "/api/bugbounty/comprehensive-assessment"
+  },
+  {
+    "name": "file-upload-testing",
+    "category": "bugbounty",
+    "endpoint": "/api/bugbounty/file-upload-testing"
+  },
+  {
+    "name": "osint-workflow",
+    "category": "bugbounty",
+    "endpoint": "/api/bugbounty/osint-workflow"
+  },
+  {
+    "name": "reconnaissance-workflow",
+    "category": "bugbounty",
+    "endpoint": "/api/bugbounty/reconnaissance-workflow"
+  },
+  {
+    "name": "vulnerability-hunting-workflow",
+    "category": "bugbounty",
+    "endpoint": "/api/bugbounty/vulnerability-hunting-workflow"
+  },
+  {
+    "name": "clear",
+    "category": "cache",
+    "endpoint": "/api/cache/clear"
+  },
+  {
+    "name": "stats",
+    "category": "cache",
+    "endpoint": "/api/cache/stats"
+  },
+  {
+    "name": "command",
+    "category": "command",
+    "endpoint": "/api/command"
+  },
+  {
+    "name": "auto-solve-challenge",
+    "category": "ctf",
+    "endpoint": "/api/ctf/auto-solve-challenge"
+  },
+  {
+    "name": "binary-analyzer",
+    "category": "ctf",
+    "endpoint": "/api/ctf/binary-analyzer"
+  },
+  {
+    "name": "create-challenge-workflow",
+    "category": "ctf",
+    "endpoint": "/api/ctf/create-challenge-workflow"
+  },
+  {
+    "name": "cryptography-solver",
+    "category": "ctf",
+    "endpoint": "/api/ctf/cryptography-solver"
+  },
+  {
+    "name": "forensics-analyzer",
+    "category": "ctf",
+    "endpoint": "/api/ctf/forensics-analyzer"
+  },
+  {
+    "name": "suggest-tools",
+    "category": "ctf",
+    "endpoint": "/api/ctf/suggest-tools"
+  },
+  {
+    "name": "team-strategy",
+    "category": "ctf",
+    "endpoint": "/api/ctf/team-strategy"
+  },
+  {
+    "name": "alternative-tools",
+    "category": "error-handling",
+    "endpoint": "/api/error-handling/alternative-tools"
+  },
+  {
+    "name": "classify-error",
+    "category": "error-handling",
+    "endpoint": "/api/error-handling/classify-error"
+  },
+  {
+    "name": "execute-with-recovery",
+    "category": "error-handling",
+    "endpoint": "/api/error-handling/execute-with-recovery"
+  },
+  {
+    "name": "fallback-chains",
+    "category": "error-handling",
+    "endpoint": "/api/error-handling/fallback-chains"
+  },
+  {
+    "name": "parameter-adjustments",
+    "category": "error-handling",
+    "endpoint": "/api/error-handling/parameter-adjustments"
+  },
+  {
+    "name": "statistics",
+    "category": "error-handling",
+    "endpoint": "/api/error-handling/statistics"
+  },
+  {
+    "name": "test-recovery",
+    "category": "error-handling",
+    "endpoint": "/api/error-handling/test-recovery"
+  },
+  {
+    "name": "create",
+    "category": "files",
+    "endpoint": "/api/files/create"
+  },
+  {
+    "name": "delete",
+    "category": "files",
+    "endpoint": "/api/files/delete"
+  },
+  {
+    "name": "list",
+    "category": "files",
+    "endpoint": "/api/files/list"
+  },
+  {
+    "name": "modify",
+    "category": "files",
+    "endpoint": "/api/files/modify"
+  },
+  {
+    "name": "analyze-target",
+    "category": "intelligence",
+    "endpoint": "/api/intelligence/analyze-target"
+  },
+  {
+    "name": "create-attack-chain",
+    "category": "intelligence",
+    "endpoint": "/api/intelligence/create-attack-chain"
+  },
+  {
+    "name": "optimize-parameters",
+    "category": "intelligence",
+    "endpoint": "/api/intelligence/optimize-parameters"
+  },
+  {
+    "name": "select-tools",
+    "category": "intelligence",
+    "endpoint": "/api/intelligence/select-tools"
+  },
+  {
+    "name": "smart-scan",
+    "category": "intelligence",
+    "endpoint": "/api/intelligence/smart-scan"
+  },
+  {
+    "name": "technology-detection",
+    "category": "intelligence",
+    "endpoint": "/api/intelligence/technology-detection"
+  },
+  {
+    "name": "generate",
+    "category": "payloads",
+    "endpoint": "/api/payloads/generate"
+  },
+  {
+    "name": "<int:pid>",
+    "category": "process",
+    "endpoint": "/api/process/terminate-gracefully/<int:pid>"
+  },
+  {
+    "name": "<task_id>",
+    "category": "process",
+    "endpoint": "/api/process/get-task-result/<task_id>"
+  },
+  {
+    "name": "auto-scaling",
+    "category": "process",
+    "endpoint": "/api/process/auto-scaling"
+  },
+  {
+    "name": "cache-stats",
+    "category": "process",
+    "endpoint": "/api/process/cache-stats"
+  },
+  {
+    "name": "clear-cache",
+    "category": "process",
+    "endpoint": "/api/process/clear-cache"
+  },
+  {
+    "name": "execute-async",
+    "category": "process",
+    "endpoint": "/api/process/execute-async"
+  },
+  {
+    "name": "health-check",
+    "category": "process",
+    "endpoint": "/api/process/health-check"
+  },
+  {
+    "name": "performance-dashboard",
+    "category": "process",
+    "endpoint": "/api/process/performance-dashboard"
+  },
+  {
+    "name": "pool-stats",
+    "category": "process",
+    "endpoint": "/api/process/pool-stats"
+  },
+  {
+    "name": "resource-usage",
+    "category": "process",
+    "endpoint": "/api/process/resource-usage"
+  },
+  {
+    "name": "scale-pool",
+    "category": "process",
+    "endpoint": "/api/process/scale-pool"
+  },
+  {
+    "name": "<int:pid>",
+    "category": "processes",
+    "endpoint": "/api/processes/status/<int:pid>"
+  },
+  {
+    "name": "<int:pid>",
+    "category": "processes",
+    "endpoint": "/api/processes/terminate/<int:pid>"
+  },
+  {
+    "name": "<int:pid>",
+    "category": "processes",
+    "endpoint": "/api/processes/pause/<int:pid>"
+  },
+  {
+    "name": "<int:pid>",
+    "category": "processes",
+    "endpoint": "/api/processes/resume/<int:pid>"
+  },
+  {
+    "name": "dashboard",
+    "category": "processes",
+    "endpoint": "/api/processes/dashboard"
+  },
+  {
+    "name": "list",
+    "category": "processes",
+    "endpoint": "/api/processes/list"
+  },
+  {
+    "name": "execute",
+    "category": "python",
+    "endpoint": "/api/python/execute"
+  },
+  {
+    "name": "install",
+    "category": "python",
+    "endpoint": "/api/python/install"
+  },
+  {
+    "name": "telemetry",
+    "category": "telemetry",
+    "endpoint": "/api/telemetry"
+  },
+  {
+    "name": "amass",
+    "category": "tools",
+    "endpoint": "/api/tools/amass"
+  },
+  {
+    "name": "anew",
+    "category": "tools",
+    "endpoint": "/api/tools/anew"
+  },
+  {
+    "name": "angr",
+    "category": "tools",
+    "endpoint": "/api/tools/angr"
+  },
+  {
+    "name": "api_fuzzer",
+    "category": "tools",
+    "endpoint": "/api/tools/api_fuzzer"
+  },
+  {
+    "name": "api_schema_analyzer",
+    "category": "tools",
+    "endpoint": "/api/tools/api_schema_analyzer"
+  },
+  {
+    "name": "arjun",
+    "category": "tools",
+    "endpoint": "/api/tools/arjun"
+  },
+  {
+    "name": "arp-scan",
+    "category": "tools",
+    "endpoint": "/api/tools/arp-scan"
+  },
+  {
+    "name": "autorecon",
+    "category": "tools",
+    "endpoint": "/api/tools/autorecon"
+  },
+  {
+    "name": "binwalk",
+    "category": "tools",
+    "endpoint": "/api/tools/binwalk"
+  },
+  {
+    "name": "browser-agent",
+    "category": "tools",
+    "endpoint": "/api/tools/browser-agent"
+  },
+  {
+    "name": "burpsuite-alternative",
+    "category": "tools",
+    "endpoint": "/api/tools/burpsuite-alternative"
+  },
+  {
+    "name": "checkov",
+    "category": "tools",
+    "endpoint": "/api/tools/checkov"
+  },
+  {
+    "name": "checksec",
+    "category": "tools",
+    "endpoint": "/api/tools/checksec"
+  },
+  {
+    "name": "clair",
+    "category": "tools",
+    "endpoint": "/api/tools/clair"
+  },
+  {
+    "name": "cloudmapper",
+    "category": "tools",
+    "endpoint": "/api/tools/cloudmapper"
+  },
+  {
+    "name": "dalfox",
+    "category": "tools",
+    "endpoint": "/api/tools/dalfox"
+  },
+  {
+    "name": "dirb",
+    "category": "tools",
+    "endpoint": "/api/tools/dirb"
+  },
+  {
+    "name": "dirsearch",
+    "category": "tools",
+    "endpoint": "/api/tools/dirsearch"
+  },
+  {
+    "name": "dnsenum",
+    "category": "tools",
+    "endpoint": "/api/tools/dnsenum"
+  },
+  {
+    "name": "docker-bench-security",
+    "category": "tools",
+    "endpoint": "/api/tools/docker-bench-security"
+  },
+  {
+    "name": "dotdotpwn",
+    "category": "tools",
+    "endpoint": "/api/tools/dotdotpwn"
+  },
+  {
+    "name": "enum4linux",
+    "category": "tools",
+    "endpoint": "/api/tools/enum4linux"
+  },
+  {
+    "name": "enum4linux-ng",
+    "category": "tools",
+    "endpoint": "/api/tools/enum4linux-ng"
+  },
+  {
+    "name": "exiftool",
+    "category": "tools",
+    "endpoint": "/api/tools/exiftool"
+  },
+  {
+    "name": "falco",
+    "category": "tools",
+    "endpoint": "/api/tools/falco"
+  },
+  {
+    "name": "feroxbuster",
+    "category": "tools",
+    "endpoint": "/api/tools/feroxbuster"
+  },
+  {
+    "name": "ffuf",
+    "category": "tools",
+    "endpoint": "/api/tools/ffuf"
+  },
+  {
+    "name": "fierce",
+    "category": "tools",
+    "endpoint": "/api/tools/fierce"
+  },
+  {
+    "name": "foremost",
+    "category": "tools",
+    "endpoint": "/api/tools/foremost"
+  },
+  {
+    "name": "gau",
+    "category": "tools",
+    "endpoint": "/api/tools/gau"
+  },
+  {
+    "name": "gdb",
+    "category": "tools",
+    "endpoint": "/api/tools/gdb"
+  },
+  {
+    "name": "gdb-peda",
+    "category": "tools",
+    "endpoint": "/api/tools/gdb-peda"
+  },
+  {
+    "name": "ghidra",
+    "category": "tools",
+    "endpoint": "/api/tools/ghidra"
+  },
+  {
+    "name": "gobuster",
+    "category": "tools",
+    "endpoint": "/api/tools/gobuster"
+  },
+  {
+    "name": "graphql_scanner",
+    "category": "tools",
+    "endpoint": "/api/tools/graphql_scanner"
+  },
+  {
+    "name": "hakrawler",
+    "category": "tools",
+    "endpoint": "/api/tools/hakrawler"
+  },
+  {
+    "name": "hashcat",
+    "category": "tools",
+    "endpoint": "/api/tools/hashcat"
+  },
+  {
+    "name": "hashpump",
+    "category": "tools",
+    "endpoint": "/api/tools/hashpump"
+  },
+  {
+    "name": "http-framework",
+    "category": "tools",
+    "endpoint": "/api/tools/http-framework"
+  },
+  {
+    "name": "httpx",
+    "category": "tools",
+    "endpoint": "/api/tools/httpx"
+  },
+  {
+    "name": "hydra",
+    "category": "tools",
+    "endpoint": "/api/tools/hydra"
+  },
+  {
+    "name": "jaeles",
+    "category": "tools",
+    "endpoint": "/api/tools/jaeles"
+  },
+  {
+    "name": "john",
+    "category": "tools",
+    "endpoint": "/api/tools/john"
+  },
+  {
+    "name": "jwt_analyzer",
+    "category": "tools",
+    "endpoint": "/api/tools/jwt_analyzer"
+  },
+  {
+    "name": "katana",
+    "category": "tools",
+    "endpoint": "/api/tools/katana"
+  },
+  {
+    "name": "kube-bench",
+    "category": "tools",
+    "endpoint": "/api/tools/kube-bench"
+  },
+  {
+    "name": "kube-hunter",
+    "category": "tools",
+    "endpoint": "/api/tools/kube-hunter"
+  },
+  {
+    "name": "libc-database",
+    "category": "tools",
+    "endpoint": "/api/tools/libc-database"
+  },
+  {
+    "name": "masscan",
+    "category": "tools",
+    "endpoint": "/api/tools/masscan"
+  },
+  {
+    "name": "metasploit",
+    "category": "tools",
+    "endpoint": "/api/tools/metasploit"
+  },
+  {
+    "name": "msfvenom",
+    "category": "tools",
+    "endpoint": "/api/tools/msfvenom"
+  },
+  {
+    "name": "nbtscan",
+    "category": "tools",
+    "endpoint": "/api/tools/nbtscan"
+  },
+  {
+    "name": "netexec",
+    "category": "tools",
+    "endpoint": "/api/tools/netexec"
+  },
+  {
+    "name": "nikto",
+    "category": "tools",
+    "endpoint": "/api/tools/nikto"
+  },
+  {
+    "name": "nmap",
+    "category": "tools",
+    "endpoint": "/api/tools/nmap"
+  },
+  {
+    "name": "nmap-advanced",
+    "category": "tools",
+    "endpoint": "/api/tools/nmap-advanced"
+  },
+  {
+    "name": "nuclei",
+    "category": "tools",
+    "endpoint": "/api/tools/nuclei"
+  },
+  {
+    "name": "objdump",
+    "category": "tools",
+    "endpoint": "/api/tools/objdump"
+  },
+  {
+    "name": "one-gadget",
+    "category": "tools",
+    "endpoint": "/api/tools/one-gadget"
+  },
+  {
+    "name": "pacu",
+    "category": "tools",
+    "endpoint": "/api/tools/pacu"
+  },
+  {
+    "name": "paramspider",
+    "category": "tools",
+    "endpoint": "/api/tools/paramspider"
+  },
+  {
+    "name": "prowler",
+    "category": "tools",
+    "endpoint": "/api/tools/prowler"
+  },
+  {
+    "name": "pwninit",
+    "category": "tools",
+    "endpoint": "/api/tools/pwninit"
+  },
+  {
+    "name": "pwntools",
+    "category": "tools",
+    "endpoint": "/api/tools/pwntools"
+  },
+  {
+    "name": "qsreplace",
+    "category": "tools",
+    "endpoint": "/api/tools/qsreplace"
+  },
+  {
+    "name": "radare2",
+    "category": "tools",
+    "endpoint": "/api/tools/radare2"
+  },
+  {
+    "name": "responder",
+    "category": "tools",
+    "endpoint": "/api/tools/responder"
+  },
+  {
+    "name": "ropgadget",
+    "category": "tools",
+    "endpoint": "/api/tools/ropgadget"
+  },
+  {
+    "name": "ropper",
+    "category": "tools",
+    "endpoint": "/api/tools/ropper"
+  },
+  {
+    "name": "rpcclient",
+    "category": "tools",
+    "endpoint": "/api/tools/rpcclient"
+  },
+  {
+    "name": "rustscan",
+    "category": "tools",
+    "endpoint": "/api/tools/rustscan"
+  },
+  {
+    "name": "scout-suite",
+    "category": "tools",
+    "endpoint": "/api/tools/scout-suite"
+  },
+  {
+    "name": "smbmap",
+    "category": "tools",
+    "endpoint": "/api/tools/smbmap"
+  },
+  {
+    "name": "sqlmap",
+    "category": "tools",
+    "endpoint": "/api/tools/sqlmap"
+  },
+  {
+    "name": "steghide",
+    "category": "tools",
+    "endpoint": "/api/tools/steghide"
+  },
+  {
+    "name": "strings",
+    "category": "tools",
+    "endpoint": "/api/tools/strings"
+  },
+  {
+    "name": "subfinder",
+    "category": "tools",
+    "endpoint": "/api/tools/subfinder"
+  },
+  {
+    "name": "terrascan",
+    "category": "tools",
+    "endpoint": "/api/tools/terrascan"
+  },
+  {
+    "name": "trivy",
+    "category": "tools",
+    "endpoint": "/api/tools/trivy"
+  },
+  {
+    "name": "uro",
+    "category": "tools",
+    "endpoint": "/api/tools/uro"
+  },
+  {
+    "name": "volatility",
+    "category": "tools",
+    "endpoint": "/api/tools/volatility"
+  },
+  {
+    "name": "volatility3",
+    "category": "tools",
+    "endpoint": "/api/tools/volatility3"
+  },
+  {
+    "name": "wafw00f",
+    "category": "tools",
+    "endpoint": "/api/tools/wafw00f"
+  },
+  {
+    "name": "waybackurls",
+    "category": "tools",
+    "endpoint": "/api/tools/waybackurls"
+  },
+  {
+    "name": "wfuzz",
+    "category": "tools",
+    "endpoint": "/api/tools/wfuzz"
+  },
+  {
+    "name": "wpscan",
+    "category": "tools",
+    "endpoint": "/api/tools/wpscan"
+  },
+  {
+    "name": "x8",
+    "category": "tools",
+    "endpoint": "/api/tools/x8"
+  },
+  {
+    "name": "xsser",
+    "category": "tools",
+    "endpoint": "/api/tools/xsser"
+  },
+  {
+    "name": "xxd",
+    "category": "tools",
+    "endpoint": "/api/tools/xxd"
+  },
+  {
+    "name": "zap",
+    "category": "tools",
+    "endpoint": "/api/tools/zap"
+  },
+  {
+    "name": "summary-report",
+    "category": "visual",
+    "endpoint": "/api/visual/summary-report"
+  },
+  {
+    "name": "tool-output",
+    "category": "visual",
+    "endpoint": "/api/visual/tool-output"
+  },
+  {
+    "name": "vulnerability-card",
+    "category": "visual",
+    "endpoint": "/api/visual/vulnerability-card"
+  },
+  {
+    "name": "attack-chains",
+    "category": "vuln-intel",
+    "endpoint": "/api/vuln-intel/attack-chains"
+  },
+  {
+    "name": "cve-monitor",
+    "category": "vuln-intel",
+    "endpoint": "/api/vuln-intel/cve-monitor"
+  },
+  {
+    "name": "exploit-generate",
+    "category": "vuln-intel",
+    "endpoint": "/api/vuln-intel/exploit-generate"
+  },
+  {
+    "name": "threat-feeds",
+    "category": "vuln-intel",
+    "endpoint": "/api/vuln-intel/threat-feeds"
+  },
+  {
+    "name": "zero-day-research",
+    "category": "vuln-intel",
+    "endpoint": "/api/vuln-intel/zero-day-research"
+  },
+  {
+    "name": "homelab",
+    "category": "network_intelligence",
+    "endpoint": "/api/intelligence/homelab"
+  }
+]
